@@ -12,7 +12,7 @@ import Select from '@mui/material/Select';
 import { Divider } from "@mui/material";
 import jobRoles from "../assets/it-job-roles.json";
 import { Phone } from "@mui/icons-material";
-import { updateResumeApi } from "../services/allApiservices";
+import { updateResumeApi } from "../services/allApiServices";
 const style = {
   position: 'absolute',
   top: '50%',

@@ -14,7 +14,7 @@ import Select from "@mui/material/Select";
 import jobRoles from "../assets/it-job-roles.json";
 import jobSkills from "../assets/jobskills.json";
 import summary from "../assets/Professional_summary.json";
-import { addResumeApi } from "../services/allApiservices";
+import { addResumeApi } from "../services/allApiServices";
 import { useNavigate } from "react-router-dom";
 const steps = [
   "Basic Informations",
