@@ -3,7 +3,7 @@ import axios from "axios";
 
 const axiosInstance = axios.create({
   baseURL: "https://rbuilder-server-9o5r.onrender.com",
-  timeout: 30000,
+  timeout: 60000,
 });
 
 // Response Interceptor
