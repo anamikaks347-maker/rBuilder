@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 import {
   getAllHistoryApi,
   deleteHistoryById,
-} from "../services/allApiservices";
+} from "../services/allApiServices";
 
 function Downloads() {
   const [history, setHistory] = useState([]);

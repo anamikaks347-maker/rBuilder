@@ -102,29 +102,23 @@ const inputRef = useRef(null);
                   <FormControl variant="standard" sx={{ my: 1, minWidth: 120 }}>
                     <InputLabel id="demo-simple-select-standard-label">Choose Job Title </InputLabel>
                    
-                     <Select  labelId="demo-simple-select-standard-label" id="demo-simple-select-standard"
-                        //    value={}
-                        // onChange={}
-                    labelId="demo-simple-select-standard-label"
-                        id="demo-simple-select-standard"
-                       value={resume?.jobTitle}
-                       onChange={(e) =>
-                         setResumeData({...resume,jobTitle: e.target.value,
-                        })
-                     }
-            >
-              <MenuItem value="">
-                <em>None</em>
-              </MenuItem>
-            {
-                jobRoles.jobRoles.map((item, index) => (
-                <MenuItem key={index} value={item}>
-                   {item}
-                </MenuItem>
-           ))
-
-            }
-            </Select>
+                    <Select
+  labelId="demo-simple-select-standard-label"
+  id="demo-simple-select-standard"
+  value={resume?.jobTitle || ""}
+  onChange={(e) =>
+    setResumeData({ ...resume, jobTitle: e.target.value })
+  }
+>
+  <MenuItem value="">
+    <em>None</em>
+  </MenuItem>
+  {jobRoles.jobRoles.map((item, index) => (
+    <MenuItem key={index} value={item}>
+      {item}
+    </MenuItem>
+  ))}
+</Select>
             </FormControl>
                     
             </div>
